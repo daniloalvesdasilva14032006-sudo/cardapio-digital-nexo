@@ -324,7 +324,9 @@
   color: var(--ink-primary);
 }
 
-.category-tab--active {
+.category-tab--active,
+.category-tab--active:hover,
+.category-tab--active:focus-visible {
   background-color: var(--store-dark-900);
   border-color: var(--store-dark-900);
   color: var(--white);
